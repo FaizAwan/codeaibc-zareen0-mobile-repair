@@ -1,2 +1,5 @@
-# codeaibc-zareen0-mobile-repair
-mobile repair by Zareen
+# mobile repair
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/mobile-repair/
